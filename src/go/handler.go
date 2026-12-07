@@ -15,7 +15,7 @@ func Handler(w http.ResponseWriter, r *http.Request) {
 	}
 
 	response := map[string]interface{}{
-		"message":   "Hello " + name + " from Go on Nexterway FaaS!",
+		"message":   "Hello " + name + " from Go on Nexterway FaaS 2027!",
 		"status":    "healthy",
 		"runtime":   "golang-" + runtime.Version(),
 		"arch":      runtime.GOARCH,
@@ -27,4 +27,3 @@ func Handler(w http.ResponseWriter, r *http.Request) {
 	w.WriteHeader(http.StatusOK)
 	_ = json.NewEncoder(w).Encode(response)
 }
-
