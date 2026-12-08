@@ -5,7 +5,7 @@ export default async function (context) {
         status: 200,
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
-            message: `Hello ${name} from Fission FaaS from NexterWay 2027!`,
+            message: `Hello ${name} from Fission FaaS from NexterWay 2026!`,
             timestamp: new Date().toISOString()
         }) + "\n"
     };
