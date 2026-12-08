@@ -4,7 +4,7 @@ use serde_json::json;
 
 pub async fn handler() -> impl IntoResponse {
     Json(json!({
-        "message": "Hello from Rust on Nexterway FaaS!",
+        "message": "Hello from Rust on Nexterway FaaS 2026!",
         "status": "healthy",
         "runtime": "rust-axum",
         "framework": "fission-rust",
